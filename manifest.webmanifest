@@ -1,0 +1,12 @@
+{
+  "name": "HZ Assistant AI",
+  "short_name": "HZ Assistant AI",
+  "description": "Your personal AI assistant workspace.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071a22",
+  "theme_color": "#071d25",
+  "icons": [
+    {"src": "assets/hz-assistant-ai-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
